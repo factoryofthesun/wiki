@@ -1,0 +1,22 @@
+.md-tabs, .md-tabs__list { overflow: visible; }
+.md-tabs__list { contain: none; }
+.md-tabs__item.wiki-has-dropdown { position: relative; }
+.md-tabs__item.wiki-has-dropdown > .md-tabs__link::after { content: " \25BE"; }
+.wiki-dropdown {
+  display: none; position: absolute; top: 100%; left: 0; z-index: 10; min-width: 13rem;
+  margin: 0; padding: .3rem 0; list-style: none; border-radius: 0 0 .2rem .2rem;
+  background: var(--md-default-bg-color); box-shadow: var(--md-shadow-z2);
+}
+.md-tabs__item.wiki-has-dropdown:hover > .wiki-dropdown,
+.md-tabs__item.wiki-has-dropdown:focus-within > .wiki-dropdown { display: block; }
+.wiki-dropdown li { margin: 0; }
+.wiki-dropdown__link {
+  display: block; padding: .35rem .9rem; font-size: .7rem; white-space: nowrap;
+  color: var(--md-default-fg-color);
+}
+.wiki-dropdown__link:hover, .wiki-dropdown__link:focus { background: var(--md-accent-fg-color--transparent); color: var(--md-accent-fg-color); }
+.wiki-dropdown__link--active { font-weight: 700; color: var(--md-accent-fg-color); }
+
+@media (min-width: 76.25em) {
+  .md-tabs__list > .md-tabs__item { padding-inline: .39rem; }
+}
